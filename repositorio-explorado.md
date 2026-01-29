@@ -1,0 +1,1 @@
+"# Repositorio Explorado - Nombre: JSON for Modern C++ - URL: https://github.com/nlohmann/json - Qu‚ hace: Librer¡a JSON para C++ - Commits interesantes: Apesar de haber abierto algunos commits, poco logr‚ entender al intentar leerlos. Estos se encontraban codificados" 
